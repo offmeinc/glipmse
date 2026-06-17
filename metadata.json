@@ -1,0 +1,6 @@
+{
+  "name": "Glimpse",
+  "description": "Uma rede social elegante e interativa inspirada no Instagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
